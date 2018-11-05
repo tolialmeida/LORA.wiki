@@ -19,16 +19,19 @@ RAK811 BreakBoard soft version: 1.0.2
 
 Selected LoraWAN 1.0.2 Region: EU868 
 
+
 OTAA: 
 Dev_EUI: 60 C5 A8 FF EE 00 00 20 
 AppEui: 70 B3 D5 7E D0 00 86 E2 
 AppKey: 19 A1 E6 F6 77 C4 BE 5E AC DE 57 29 1F 86 8C 3B 
 OTAA Join Start... 
+
 OTAA: 
 Dev_EUI: 60 C5 A8 FF EE 00 00 20 
 AppEui: 70 B3 D5 7E D0 00 86 E2 
 AppKey: 19 A1 E6 F6 77 C4 BE 5E AC DE 57 29 1F 86 8C 3B 
 OTAA Join Start... 
+
 OTAA: 
 Dev_EUI: 60 C5 A8 FF EE 00 00 20 
 AppEui: 70 B3 D5 7E D0 00 86 E2 

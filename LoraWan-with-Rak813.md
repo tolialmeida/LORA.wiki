@@ -37,3 +37,8 @@ Dev_EUI: 60 C5 A8 FF EE 00 00 20
 AppEui: 70 B3 D5 7E D0 00 86 E2 
 AppKey: 19 A1 E6 F6 77 C4 BE 5E AC DE 57 29 1F 86 8C 3B 
 OTAA Join Start... 
+
+
+
+* Now is necesary to understand library: https://os.mbed.com/teams/Semtech/code/LoRaWAN-NAMote72-Application-Demo/
+and in general http://stackforce.github.io/LoRaMac-doc/index.html

@@ -1,4 +1,4 @@
-Rak813 board:
+Rak811 board:
 Create a file 
 * git clone https://github.com/Ebiroll/RAK811_BreakBoard 
 * this page had add all files necesary to compile via platformio: first he want to create new module to platformio:

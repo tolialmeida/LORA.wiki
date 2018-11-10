@@ -1,5 +1,7 @@
 Rak811 board:
+
 MCU= STM32L151GBU6 + SX1276
+
 Create a file 
 * git clone https://github.com/Ebiroll/RAK811_BreakBoard 
 * this page had add all files necesary to compile via platformio: first he want to create new module to platformio:

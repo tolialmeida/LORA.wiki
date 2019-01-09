@@ -1,0 +1,1 @@
+* Objetivo: realizar una enlace con dos nodos rak811 lo más lejos posible

@@ -1,1 +1,2 @@
-* Objetivo: realizar una enlace con dos nodos rak811 lo más lejos posible
+* Objetivo: realizar una enlace con dos nodos rak811 lo más lejos posible, por ello se realizará en tres fases: crear un enlace con las propias antenas del rak, crear una antena receptora de gran sensibilidad y finalmente montarlo para comprobar el alcance realizado.
+

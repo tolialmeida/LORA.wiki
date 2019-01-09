@@ -1,2 +1,5 @@
 * Objetivo: realizar una enlace con dos nodos rak811 lo más lejos posible, por ello se realizará en tres fases: crear un enlace con las propias antenas del rak, crear una antena receptora de gran sensibilidad y finalmente montarlo para comprobar el alcance realizado.
 
+* 1) Haber realizado el caso Lorawan with rak811 para dejar preparado platformio. Sustituir el main.c por el del ping pong 
+https://github.com/RAKWireless/RAK8211-BLE-LoRa/tree/master/src/apps/ping-pong/SensorNode
+pio run (compilamos) y stm32flash -w .pioenvs/rak811/firmware.bin -v -g 0x0 /dev/ttyUSB0, haremos igual con el otro nodo, aprovechamos la salidas print para mostrar lo que queramos y verlo a través del puerto serie.

@@ -2,6 +2,6 @@
 
 * 1) Haber realizado el caso Lorawan with rak811 para dejar preparado platformio. Sustituir el main.c por el del ping pong 
 https://github.com/RAKWireless/RAK8211-BLE-LoRa/tree/master/src/apps/ping-pong/SensorNode
-pio run (compilamos) y stm32flash -w .pioenvs/rak811/firmware.bin -v -g 0x0 /dev/ttyUSB0, haremos igual con el otro nodo, aprovechamos la salidas print para mostrar lo que queramos y verlo a través del puerto serie.
+pio run (compilamos) y stm32flash -w .pioenvs/rak811/firmware.bin -v -g 0x0 /dev/ttyUSB0, haremos igual con el otro nodo, aprovechamos la salidas print para mostrar lo que queramos en el main y verlo a través del puerto serie: picocom -b 115200 --echo /dev/ttyUSB0
 
-*En el main también se comprueba que está la máxima potencia 14b pero el sf está al mínimo ( mayor rapidez de datos pero  no tan lejos), se pone a 12.
+* En el main también se comprueba que está la máxima potencia 14b pero el sf está al mínimo ( mayor rapidez de datos pero  no tan lejos), se pone a 12.Se hace este cambio para compararlo con el RFM95W (distancia máxima de 600m, con cable como antena)
